@@ -5,6 +5,8 @@ description: 주방 상부장이 높아서 위 칸을 못 쓰거나, 반대로 �
 tag: 주방
 crumb: 상부장 높이 조절
 repair: upper-cabinet
+date: 2026-11-29
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

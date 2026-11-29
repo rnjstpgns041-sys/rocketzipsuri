@@ -13,10 +13,10 @@
 - 벽 구멍 가리기 말고 메우기 (/k/wall-hole-repair) (검색어: 벽 구멍 가리기, 벽 구멍 보수)
 - 월세 수리 집주인, 집수리 요청할 때 사진 남기기 (/k/after-move-repair) (검색어: 월세 수리 집주인, 월세 수리요청)
 - 붙박이장 철거 후 재설치, 옮겨 달 수 있나요 (/k/closet-removal-company) (검색어: 붙박이장 철거 후 재설치)
-- 작은방 붙박이장 철거, 방 넓게 쓰기 (/k/closet-removal-company) (검색어: 작은방 붙박이장 철거)
-- 싱크대 상판 교체, 상판만 바꿀 수 있나요 (/k/countertop-repair-company) (검색어: 싱크대 상판 교체, 싱크대 상판 수리)
+- 작은방 붙박이장 철거, 방 넓게 쓰기 (/k/closet-removal-company) (검색어: 작은방 붙박이장 철거) (완료: small-room-closet-removal)
+- 싱크대 상판 교체, 상판만 바꿀 수 있나요 (/k/countertop-repair-company) (검색어: 싱크대 상판 교체, 싱크대 상판 수리) (완료: countertop-replace-only)
 - 화장실 타일 교체, 전체 말고 부분으로 (/k/tile-partial) (검색어: 화장실 타일 교체)
-- 아파트 신발장 교체 (/k/shoe-cabinet) (검색어: 아파트 신발장 교체)
+- 아파트 신발장 교체 (/k/shoe-cabinet) (검색어: 아파트 신발장 교체) (완료: apartment-shoe-cabinet-replace)
 - 아파트 전등 교체, LED 로 바꿀 때 (/k/light-replace) (검색어: 아파트 led 전등 교체, 거실 전등 교체)
 
 ## 욕실

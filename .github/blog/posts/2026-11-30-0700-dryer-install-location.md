@@ -7,6 +7,8 @@ crumb: 건조기 설치 위치
 image: /img/c/224394538563-a.webp
 image_alt: 좁은 세탁실에 선반을 짜 넣고 건조기를 세탁기 위로 올린 모습
 repair: dryer-rack
+date: 2026-11-30
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

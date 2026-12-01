@@ -5,6 +5,8 @@ description: 문손잡이에 부딪히거나 물건에 찍혀 석고보드 벽�
 tag: 벽·바닥
 crumb: 벽 구멍 메우기
 repair: wall-hole
+date: 2026-12-01
+time: 22:00
 ---
 
 ## 한 줄로 정리하면

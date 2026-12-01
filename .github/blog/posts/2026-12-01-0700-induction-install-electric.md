@@ -7,6 +7,8 @@ crumb: 인덕션 설치 전기
 image: /img/c/224359030070-a.webp
 image_alt: 가스레인지를 떼고 대리석 상판을 인덕션 규격대로 잘라 매립 자리를 만든 주방
 repair: induction-cut
+date: 2026-12-01
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

@@ -18,6 +18,9 @@
 - 화장실 타일 교체, 전체 말고 부분으로 (/k/tile-partial) (검색어: 화장실 타일 교체)
 - 아파트 신발장 교체 (/k/shoe-cabinet) (검색어: 아파트 신발장 교체)
 - 아파트 전등 교체, LED 로 바꿀 때 (/k/light-replace) (검색어: 아파트 led 전등 교체, 거실 전등 교체)
+- 화장실 문턱 교체, 대리석 문턱 깨짐·높이 (/k/marble-chip) (검색어: 화장실 문턱 교체, 화장실 문턱 대리석) (완료: bathroom-threshold-replace)
+- 화장실 타일 들뜸 원인과 보수 (/k/tile-lift) (검색어: 타일 들뜸, 화장실 타일 들뜸 보수) (완료: bathroom-tile-lifted-cause)
+- 결로 곰팡이 벽지, 겨울마다 생길 때 (/k/wallpaper-patch) (검색어: 결로 곰팡이 벽지, 벽지 결로 곰팡이) (완료: wallpaper-condensation-mold)
 
 ## 욕실
 - 욕실 실리콘 곰팡이, 닦아도 안 지워질 때 재시공해야 하나요? (/k/bathroom-silicone)

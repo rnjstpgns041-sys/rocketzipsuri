@@ -5,6 +5,8 @@ description: 쓰던 붙박이장을 떼어 다른 방이나 이사 갈 집에 �
 tag: 문·수납
 crumb: 붙박이장 철거 후 재설치
 repair: closet-removal
+date: 2026-12-02
+time: 22:00
 ---
 
 ## 한 줄로 정리하면

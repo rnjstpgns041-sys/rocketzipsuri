@@ -7,6 +7,8 @@ crumb: 작은방 붙박이장 철거
 image: /img/c/224409040170-a.webp
 image_alt: 필요 없는 수납장을 걷어내고 넓게 정리한 공간
 repair: closet-removal
+date: 2026-12-02
+time: 22:00
 ---
 
 ## 한 줄로 정리하면

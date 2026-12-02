@@ -5,6 +5,8 @@ description: 아파트 현관 신발장을 바꾸고 싶을 때 통째 교체, �
 tag: 문·수납
 crumb: 아파트 신발장 교체
 repair: door-hinge
+date: 2026-12-03
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

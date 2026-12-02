@@ -5,6 +5,8 @@ description: 싱크대 상판만 따로 바꿀 수 있는지, 교체 대신 부�
 tag: 주방
 crumb: 싱크대 상판 교체
 repair: countertop-repair
+date: 2026-12-03
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

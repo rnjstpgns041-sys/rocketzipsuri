@@ -5,6 +5,8 @@ description: 겨울에 현관문 틈으로 찬바람이 들어올 때 문풍지�
 tag: 문·수납
 crumb: 현관문 외풍 차단
 repair: door-hinge
+date: 2026-12-05
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

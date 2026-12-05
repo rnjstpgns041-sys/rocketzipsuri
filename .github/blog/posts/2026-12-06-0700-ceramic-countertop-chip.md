@@ -5,6 +5,8 @@ description: 세라믹 상판 모서리가 깨지거나 금이 갔을 때 보수
 tag: 주방
 crumb: 세라믹 상판 깨짐
 repair: countertop-repair
+date: 2026-12-06
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

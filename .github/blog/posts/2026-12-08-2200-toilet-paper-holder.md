@@ -5,6 +5,8 @@ description: 욕실 휴지걸이가 헐거워지거나 녹슬었을 때 교체�
 tag: 욕실
 crumb: 욕실 휴지걸이 교체
 repair: wall-hole
+date: 2026-12-08
+time: 22:00
 ---
 
 ## 한 줄로 정리하면

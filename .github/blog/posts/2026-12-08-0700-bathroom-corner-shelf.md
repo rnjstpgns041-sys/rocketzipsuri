@@ -5,6 +5,8 @@ description: 욕실 유리 코너선반이 처지거나 녹슬었을 때 떼어 
 tag: 욕실
 crumb: 욕실 코너선반
 repair: wall-hole
+date: 2026-12-08
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

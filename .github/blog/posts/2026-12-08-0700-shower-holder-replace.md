@@ -5,6 +5,8 @@ description: 샤워기 걸이가 흘러내리거나 각도가 안 잡힐 때, �
 tag: 욕실
 crumb: 샤워기 걸이 교체
 repair: faucet
+date: 2026-12-08
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

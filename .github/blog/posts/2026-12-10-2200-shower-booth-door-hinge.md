@@ -5,6 +5,8 @@ description: 샤워부스 유리문이 처지거나 바닥에 끌리고 끝까�
 tag: 욕실
 crumb: 샤워부스 문 경첩
 repair: door-hinge
+date: 2026-12-10
+time: 22:00
 ---
 
 ## 한 줄로 정리하면

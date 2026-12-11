@@ -5,6 +5,8 @@ description: 현관문이 바닥에 끌리거나 도어락 걸쇠가 안 맞고,
 tag: 문·수납
 crumb: 현관문 경첩
 repair: door-hinge
+date: 2026-12-11
+time: 22:00
 ---
 
 ## 한 줄로 정리하면

@@ -548,3 +548,11 @@
 - 실리콘 변색 (/k/bathroom-silicone) (검색어: 실리콘 변색, 실리콘 변색 이유) (자동완성 8개) (완료: silicone-yellowing)
 - 세탁기 건조기 직렬 설치 높이·단점 (/k/washer-dryer-stack) (검색어: 세탁기 건조기 직렬, 세탁기 건조기 직렬설치 단점) (완료: washer-dryer-stack-height)
 - 빌트인 냉장고 경첩·소음 (/k/fridge-cabinet) (검색어: 빌트인 냉장고, 빌트인 냉장고 경첩) (builtin-fridge-move-remove 와 겹치는지 확인)
+
+## 2026-12-13 추가 (많이 찾는 검색어, 자동완성 확인)
+- 미닫이문 레일 수리 (/k/door-repair-company) (검색어: 미닫이문 레일, 미닫이문 레일 수리, 미닫이문 레일 빠짐) (완료: sliding-door-rail-repair)
+- 포켓도어 수리 (/k/door-repair-company) (검색어: 포켓도어, 포켓도어 수리, 포켓도어 레일) (완료: pocket-door-repair)
+- 언더싱크볼 vs 인셋 (/k/sink-bowl) (검색어: 언더싱크볼, 언더 싱크볼 교체, 사각싱크볼 교체) (완료: under-sink-bowl)
+- 욕조 수전 교체 (/k/shower-faucet) (검색어: 욕조 수전 교체, 욕조 수전 교체 방법) (완료: bathtub-faucet-replace)
+- 거위목 수전 (/k/faucet-replace) (검색어: 거위목 수전, 싱크대 거위목 수전, 거위목 수전 단점) (완료: gooseneck-faucet)
+- 원홀 수전·벽수전 (/k/faucet-replace) (검색어: 원홀 수전, 싱크대 원홀 수전, 벽수전 교체) (완료: one-hole-vs-wall-faucet)

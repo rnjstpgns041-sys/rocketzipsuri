@@ -83,3 +83,9 @@
 - 겨울 수도 동파 뒤 수전 교체 (12~2월)
 - 이사철 집수리 (2~3월, 8~9월)
 - 장마 전 실리콘·배수구 점검 (5~6월)
+
+## 새로 고른 주제 (2026-12-13, 네이버 자동완성 확인)
+- 화장실 곰팡이 제거, 제거제로 닦아도 또 생길 때 (/k/bathroom-silicone, /k/tile-grout) (검색어: 화장실 곰팡이 제거, 10개) (완료: bathroom-mold-remove-where)
+- 칸스톤 상판 갈라짐·타공 (/repair/countertop-repair) (검색어: 칸스톤 상판 갈라짐, 칸스톤 상판 타공, 9개) (완료: kanstone-countertop-crack-hole)
+- 힘펠 환풍기 소음·고장·교체 (/k/bathroom-fan) (검색어: 힘펠 환풍기 소음, 힘펠 환풍기 교체, 10개) (완료: himpel-fan-noise-replace)
+- 다음 후보: 장판 교체(10, 하는 작업인지 확인), 수도 동파방지(10, frozen-faucet·washer-freeze 와 겹침 주의). 적음: 보조키 설치(2), 변기 막힘(7, 하는 작업인지 확인)

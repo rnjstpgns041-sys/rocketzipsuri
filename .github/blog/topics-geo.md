@@ -556,3 +556,12 @@
 - 욕조 수전 교체 (/k/shower-faucet) (검색어: 욕조 수전 교체, 욕조 수전 교체 방법) (완료: bathtub-faucet-replace)
 - 거위목 수전 (/k/faucet-replace) (검색어: 거위목 수전, 싱크대 거위목 수전, 거위목 수전 단점) (완료: gooseneck-faucet)
 - 원홀 수전·벽수전 (/k/faucet-replace) (검색어: 원홀 수전, 싱크대 원홀 수전, 벽수전 교체) (완료: one-hole-vs-wall-faucet)
+
+## 2026-12-14 추가 (많이 찾는 검색어, 자동완성 확인)
+- 푸시풀 도어락 (/k/front-door-lock) (검색어: 푸시풀 도어락, 무타공 푸시풀 도어락) (완료: push-pull-door-lock)
+- 플로어힌지 조절·교체 (/k/hinge-repair) (검색어: 플로어힌지, 플로어 힌지 조절, 플로어 힌지 교체) (완료: floor-hinge-adjust)
+- 원슬라이딩 중문 (/k/jungmun-wire) (검색어: 원슬라이딩 중문, 원슬라이딩 중문 댐퍼, 원슬라이딩 중문 단점) (완료: one-sliding-jungmun)
+- 스윙도어 중문 (/k/hinge-repair) (검색어: 스윙도어 중문, 스윙도어 경첩) (완료: swing-door-jungmun)
+- 현관문 손잡이 교체 (/k/entrance-door-repair) (검색어: 현관문 손잡이, 현관문 손잡이 교체, 현관문 손잡이 고장) (완료: front-door-handle)
+- 문틀 몰딩 보수 (/k/molding-repair) (검색어: 문틀 몰딩, 문틀 몰딩 보수, 문틀 몰딩 떨어짐) (완료: door-frame-molding)
+- 도어락 배터리 (/k/front-door-lock) (검색어: 도어락 배터리, 도어락 배터리 방전, 도어락 배터리 교체) (완료: door-lock-battery)

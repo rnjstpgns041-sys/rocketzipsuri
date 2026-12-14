@@ -5,6 +5,8 @@ description: 칸스톤(엔지니어드스톤) 상판이 갈라졌을 때 원인�
 tag: 주방
 crumb: 칸스톤 상판 갈라짐·타공
 repair: countertop-repair
+date: 2026-12-14
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

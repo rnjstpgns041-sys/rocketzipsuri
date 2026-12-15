@@ -5,6 +5,8 @@ description: 발로 밟아 물을 켜고 끄는 싱크대 절수페달이 어떻
 tag: 주방
 crumb: 싱크대 절수페달
 repair: faucet
+date: 2026-12-16
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

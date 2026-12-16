@@ -5,6 +5,8 @@ description: 화장실 세면대 위 선반을 무타공(붙이는 방식)과 �
 tag: 욕실
 crumb: 세면대 선반 설치
 repair: wall-hole
+date: 2026-12-16
+time: 22:00
 ---
 
 ## 한 줄로 정리하면

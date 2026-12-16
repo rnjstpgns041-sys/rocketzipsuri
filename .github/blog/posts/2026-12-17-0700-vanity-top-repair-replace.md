@@ -5,6 +5,8 @@ description: 욕실 세면 화장대 상판이 누렇게 변하거나 깨지고 
 tag: 욕실
 crumb: 화장대 상판 교체
 repair: countertop-repair
+date: 2026-12-17
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

@@ -5,6 +5,8 @@ description: 방문이 끝까지 안 닫히거나 '딸깍' 하고 걸리지 않�
 tag: 문·수납
 crumb: 방문 안닫힘
 repair: door-hinge
+date: 2026-12-18
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

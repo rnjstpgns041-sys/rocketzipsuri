@@ -5,6 +5,8 @@ description: 해바라기 샤워기에서 잠근 뒤에도 물이 떨어지거�
 tag: 욕실
 crumb: 해바라기 샤워기 교체
 repair: faucet
+date: 2026-12-18
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

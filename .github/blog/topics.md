@@ -83,3 +83,10 @@
 - 겨울 수도 동파 뒤 수전 교체 (12~2월)
 - 이사철 집수리 (2~3월, 8~9월)
 - 장마 전 실리콘·배수구 점검 (5~6월)
+
+## 새로 고른 주제 (2026-12-17 저녁, 네이버 자동완성 10개)
+- 변기 깨짐, 보수로 될까 교체해야 할까 (/k/toilet-replace) (검색어: 변기 깨짐, 변기 깨짐 보수) (완료: toilet-crack-repair-or-replace)
+- 욕조 깨짐 수리, 보수로 될까 교체해야 할까 (/repair/bathtub-repair) (검색어: 욕조 깨짐, 욕조 깨짐 수리) (완료: bathtub-crack-repair)
+- 콘센트 증설, 콘센트 하나 더 내기 (/k/outlet-replace) (검색어: 콘센트 증설, 주방 콘센트 증설) (완료: outlet-add-extension)
+- 세면대 깨짐 보수·교체 (/k/washbasin-replace) (검색어: 세면대 깨짐, 세면대 깨짐 보수)
+- 타일 깨짐 보수, 욕실 타일 한 장만 (/k/tile-partial) (검색어: 타일 깨짐 보수) — bathroom-tile-crack-cause 와 겹치는지 먼저 확인

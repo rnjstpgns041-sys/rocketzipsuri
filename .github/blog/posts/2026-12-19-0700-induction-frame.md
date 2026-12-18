@@ -5,6 +5,8 @@ description: 가스레인지를 떼고 남은 큰 구멍이나 매립하기 어�
 tag: 주방
 crumb: 인덕션 프레임
 repair: induction-cut
+date: 2026-12-19
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

@@ -5,6 +5,8 @@ description: 넓게 물이 나오는 싱크대 폭포수 수전의 장단점, �
 tag: 주방
 crumb: 폭포수 수전
 repair: faucet
+date: 2026-12-19
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

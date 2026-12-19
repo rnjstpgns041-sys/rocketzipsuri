@@ -7,6 +7,8 @@ crumb: 욕조 깨짐
 image: /img/c/224353976750-a.webp
 image_alt: 표면 손상을 보수하고 코팅으로 복원한 욕조
 repair: bathtub-repair
+date: 2026-12-20
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

@@ -5,6 +5,8 @@ description: 세면대 아래 바닥이 젖을 때 수전 연결 호스·팝업 
 tag: 욕실
 crumb: 세면대 누수
 repair: sink-popup
+date: 2026-12-21
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

@@ -7,6 +7,8 @@ crumb: 가구 폐기물 처리
 image: /img/c/224409040170-p1.webp
 image_alt: 수납장을 뜯어내며 나온 자재를 마대에 담아 둔 철거 현장
 repair: closet-removal
+date: 2026-12-22
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

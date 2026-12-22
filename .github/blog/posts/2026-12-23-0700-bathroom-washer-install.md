@@ -5,6 +5,8 @@ description: 세탁실이 없어 화장실에 세탁기를 두어야 할 때 수
 tag: 가전 설치
 crumb: 화장실 세탁기 설치
 repair: faucet
+date: 2026-12-23
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

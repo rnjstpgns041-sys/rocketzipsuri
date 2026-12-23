@@ -5,6 +5,8 @@ description: 욕실 수건걸이를 바꿀 때 길이·사이즈 고르는 법, 
 tag: 욕실
 crumb: 수건걸이 교체
 repair: wall-hole
+date: 2026-12-24
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

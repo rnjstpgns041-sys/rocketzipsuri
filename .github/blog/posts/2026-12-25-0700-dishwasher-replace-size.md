@@ -7,6 +7,8 @@ crumb: 식기세척기 교체
 image: /img/c/224369216537-a.webp
 image_alt: 싱크대 하부장에 빌트인으로 넣은 식기세척기
 repair: dishwasher
+date: 2026-12-25
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

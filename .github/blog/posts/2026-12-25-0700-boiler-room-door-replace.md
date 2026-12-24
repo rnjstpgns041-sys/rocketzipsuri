@@ -5,6 +5,8 @@ description: 베란다 보일러실 문이 틀어져 안 닫히거나 틈으로 
 tag: 문·수납
 crumb: 보일러실 문 교체
 repair: door-hinge
+date: 2026-12-25
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

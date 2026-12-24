@@ -7,6 +7,12 @@ const kst = (ms) => new Date(ms + 9 * 3600e3).toISOString().slice(0, 10);
 function src(r) {
   if (!r) return '직접 방문';
   if (r === 'blog.naver.com' || r === 'm.blog.naver.com') return '네이버 블로그';
+  if (/chatgpt|openai/.test(r)) return 'AI · ChatGPT';
+  if (r.includes('perplexity')) return 'AI · Perplexity';
+  if (r.includes('gemini') || r.includes('bard.google')) return 'AI · Gemini';
+  if (r.includes('copilot')) return 'AI · Copilot';
+  if (r.includes('claude.ai')) return 'AI · Claude';
+  if (r.includes('wrtn')) return 'AI · 뤼튼';
   if (r.includes('naver')) return '네이버 검색';
   if (r.includes('google')) return '구글 검색';
   if (r.includes('daum')) return '다음 검색';

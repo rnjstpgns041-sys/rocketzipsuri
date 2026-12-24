@@ -62,6 +62,7 @@ jobs:
           else
             python3 .github/blog/publish.py --publish
           fi
+          python3 .github/blog/ai_box.py   # AI 검색용 '한눈에 보기' 상자·llms.txt (새 페이지에도 자동)
           left=$(ls .github/blog/queue/*.md 2>/dev/null | wc -l)
           echo "남은 대기 글: $left"
           if [ "$left" -lt 4 ]; then echo "::warning::블로그 대기 글이 ${left}개 남았어요"; fi

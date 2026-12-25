@@ -5,6 +5,8 @@ description: 샤워기 수압이 갑자기 약해졌을 때 헤드 막힘, 호�
 tag: 욕실
 crumb: 샤워기 수압 약할 때
 repair: faucet
+date: 2026-12-26
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

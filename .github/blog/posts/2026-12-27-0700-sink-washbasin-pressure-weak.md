@@ -5,6 +5,8 @@ description: 싱크대나 세면대 물줄기가 갑자기 약해졌을 때 토�
 tag: 주방
 crumb: 싱크대·세면대 수압 약할 때
 repair: faucet
+date: 2026-12-27
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

@@ -12,8 +12,8 @@
 - 실제 시공 사례(전후 사진): https://rocketzipsuri.com/cases/
 - 시공 지역별 사례: https://rocketzipsuri.com/area/
 - 자주 묻는 질문: https://rocketzipsuri.com/faq/
-- 많이 찾는 집수리 키워드별 안내 2380개: https://rocketzipsuri.com/k/
-- 집수리 블로그 564편: https://rocketzipsuri.com/blog/
+- 많이 찾는 집수리 키워드별 안내 2410개: https://rocketzipsuri.com/k/
+- 집수리 블로그 570편: https://rocketzipsuri.com/blog/
 
 ## 시공분야 (작업별 안내)
 
@@ -113,6 +113,7 @@
 - [세탁기 건조기 직렬 설치, 높이와 단점은 무엇인가요?](https://rocketzipsuri.com/blog/washer-dryer-stack-height/)
 - [화장실 문이 안 닫히고 바닥에 긁힐 때, 경첩만 바꾸면 될까? 원인별 해결법](https://rocketzipsuri.com/blog/bathroom-door-not-closing/)
 - [외벽 실리콘 보수, 갈라지고 떨어졌을 때 언제 다시 해야 하나요?](https://rocketzipsuri.com/blog/exterior-wall-silicone/)
+- [린나이 인덕션, 가스레인지에서 바꿀 때 무엇을 준비하나요?](https://rocketzipsuri.com/blog/rinnai-induction-replace/)
 - [주방 줄눈 보수, 깨지고 착색됐을 때](https://rocketzipsuri.com/blog/kitchen-grout-repair/)
 - [김포·파주·안양 화장실 환풍기 교체, 새 아파트 환풍기도 바꿔야 할까?](https://rocketzipsuri.com/blog/bathroom-fan-gimpo-paju/)
 - [해바라기 샤워기 교체, 헤드만 바꿀까 세트째 바꿀까? 물이 떨어지고 수압이 약할 때](https://rocketzipsuri.com/blog/rain-shower-replace/)
@@ -139,4 +140,3 @@
 - [부천·동작·용산 전등 교체, 베란다 전등 교체](https://rocketzipsuri.com/blog/light-replace-bucheon-dongjak/)
 - [베란다 빨래건조대(봉)가 처지거나 고장 났을 때, 천장에 새로 달 수 있을까?](https://rocketzipsuri.com/blog/clothes-dryer-bar-ceiling/)
 - [시스템행거 설치, 치수 재는 법과 벽·천장 고정](https://rocketzipsuri.com/blog/system-hanger-install/)
-- [인덕션 설치 도시가스, 가스레인지 떼고 나면 가스 배관은 어떻게 하나요?](https://rocketzipsuri.com/blog/induction-city-gas-cap/)

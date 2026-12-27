@@ -12,8 +12,8 @@
 - 실제 시공 사례(전후 사진): https://rocketzipsuri.com/cases/
 - 시공 지역별 사례: https://rocketzipsuri.com/area/
 - 자주 묻는 질문: https://rocketzipsuri.com/faq/
-- 많이 찾는 집수리 키워드별 안내 2410개: https://rocketzipsuri.com/k/
-- 집수리 블로그 572편: https://rocketzipsuri.com/blog/
+- 많이 찾는 집수리 키워드별 안내 2440개: https://rocketzipsuri.com/k/
+- 집수리 블로그 577편: https://rocketzipsuri.com/blog/
 
 ## 시공분야 (작업별 안내)
 
@@ -109,6 +109,7 @@
 - [건조기 배수호스 연결·연장, 물통 대신 바로 빼는 방법](https://rocketzipsuri.com/blog/dryer-drain-hose-extend/)
 - [싱크대 안 바꾸고 식기세척기 넣기, 하부장 한 칸이면 될까?](https://rocketzipsuri.com/blog/sink-dishwasher-no-replace/)
 - [노원·수원·용인·일산·광진·성동 화장실 환풍기 교체, 환풍기에서 덜덜 소리가 날 때](https://rocketzipsuri.com/blog/bathroom-fan-nowon-suwon/)
+- [쿠쿠 식기세척기 설치, 6인용은 어디에 두고 어떻게 연결하나요?](https://rocketzipsuri.com/blog/cuckoo-dishwasher-install/)
 - [KCC 창호 손잡이 수리, 손잡이만 바꿀 수 있나요?](https://rocketzipsuri.com/blog/kcc-window-handle/)
 - [세탁기 건조기 직렬 설치, 높이와 단점은 무엇인가요?](https://rocketzipsuri.com/blog/washer-dryer-stack-height/)
 - [화장실 문이 안 닫히고 바닥에 긁힐 때, 경첩만 바꾸면 될까? 원인별 해결법](https://rocketzipsuri.com/blog/bathroom-door-not-closing/)
@@ -139,4 +140,3 @@
 - [도어락 배터리, 방전돼서 안 열릴 때 어떻게 하나요?](https://rocketzipsuri.com/blog/door-lock-battery/)
 - [부천·동작·용산 전등 교체, 베란다 전등 교체](https://rocketzipsuri.com/blog/light-replace-bucheon-dongjak/)
 - [베란다 빨래건조대(봉)가 처지거나 고장 났을 때, 천장에 새로 달 수 있을까?](https://rocketzipsuri.com/blog/clothes-dryer-bar-ceiling/)
-- [시스템행거 설치, 치수 재는 법과 벽·천장 고정](https://rocketzipsuri.com/blog/system-hanger-install/)

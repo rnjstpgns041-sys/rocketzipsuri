@@ -5,6 +5,8 @@ description: 싱크대나 세면대에서 온수가 안 나오거나 미지근�
 tag: 주방
 crumb: 싱크대·세면대 온수 안 나옴
 repair: faucet
+date: 2026-12-29
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

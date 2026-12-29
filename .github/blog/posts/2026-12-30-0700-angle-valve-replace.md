@@ -5,6 +5,8 @@ description: 싱크대·세면대·변기 아래 벽에서 나온 앵글밸브�
 tag: 주방
 crumb: 앵글밸브 교체
 repair: faucet
+date: 2026-12-30
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

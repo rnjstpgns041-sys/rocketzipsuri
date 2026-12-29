@@ -7,6 +7,8 @@ crumb: 식기세척기 6인용 12인용
 image: /img/c/224335005143-a.webp
 image_alt: 싱크대 옆 상판 위에 6인용 식기세척기를 놓고 급수·배수를 연결한 주방
 repair: dishwasher
+date: 2026-12-30
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

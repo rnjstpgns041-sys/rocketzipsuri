@@ -5,6 +5,8 @@ description: 현관문 틈으로 복도·엘리베이터 소리가 들어올 때
 tag: 문·수납
 crumb: 현관문 소음 차단
 repair: door-hinge
+date: 2026-12-31
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

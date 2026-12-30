@@ -5,6 +5,8 @@ description: 욕실·주방의 오래된 실리콘을 떼어 낼 때 칼·헤라
 tag: 욕실
 crumb: 실리콘 제거 방법
 repair: bathtub-repair
+date: 2026-12-31
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

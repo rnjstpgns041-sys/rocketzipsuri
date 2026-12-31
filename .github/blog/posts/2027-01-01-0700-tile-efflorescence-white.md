@@ -5,6 +5,8 @@ description: 욕실·베란다·현관 타일 줄눈에 하얗게 피는 백화�
 tag: 벽·바닥
 crumb: 타일 백화현상
 repair: wall-hole
+date: 2027-01-01
+time: 07:00
 ---
 
 ## 한 줄로 정리하면

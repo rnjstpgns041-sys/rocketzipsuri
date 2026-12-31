@@ -720,3 +720,12 @@
 - 오브제 식기세척기 크기 (검색어: 오브제 식기세척기) (완료: objet-dishwasher-size)
 - 코웨이 인덕션 렌탈 설치 준비 (검색어: 코웨이 인덕션) (완료: coway-induction-install)
 - 적음: 밀레 식기세척기 설치(3), 오브제 인덕션(0)
+
+## 2027-01-01 추가 (자동완성 10개 확인)
+- 빌트인 전자레인지 철거·교체 (검색어: 빌트인 전자레인지) (완료: builtin-microwave-replace)
+- 빌트인 냉장고 경첩 (검색어: 빌트인 냉장고) (완료: builtin-fridge-hinge)
+- 비스포크 정수기 설치 (검색어: 비스포크 정수기) (완료: bespoke-water-purifier-install)
+- 빌트인 세탁기 교체 (검색어: 빌트인 세탁기) (완료: builtin-washer-replace)
+- 빌트인 정수기 설치 (검색어: 빌트인 정수기) (완료: builtin-water-purifier)
+- 빌트인 후드 설치 (검색어: 빌트인 후드) (완료: builtin-hood-install)
+- 적음: 비스포크 후드(4), 광파오븐 빌트인(5). 퓨리케어·오브제 정수기(10)는 LG 정수기 글과, 빌트인 오븐(10)은 오븐장 글과 겹쳐 건너뜀

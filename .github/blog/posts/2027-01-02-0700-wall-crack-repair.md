@@ -5,6 +5,8 @@ description: 집 안 벽에 생긴 금(크랙)을 실금·석고보드 이음매
 tag: 벽·바닥
 crumb: 벽 크랙 보수
 repair: wall-hole
+date: 2027-01-02
+time: 07:00
 ---
 
 ## 한 줄로 정리하면
